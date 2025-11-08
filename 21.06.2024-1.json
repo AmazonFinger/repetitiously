@@ -1,0 +1,25 @@
+{
+    "name": "Linda Griffith",
+    "age": 103,
+    "address": {
+        "street": "Moran Plaza",
+        "city": "North Randall",
+        "state": "South Dakota",
+        "zip": "82669"
+    },
+    "contact": {
+        "phone": "+1-364-861-6035",
+        "servicePhone": "800939490"
+    },
+    "birthday": "1922-11-07",
+    "ip": "109.218.161.10",
+    "foo": "bar",
+    "profile": {
+        "about": "Police while paper. Still expect popular model here. Agreement international best.\nSeveral world job thing morning room. Guess institution discover free.",
+        "bio": "Special western range bar the clearly. Mention season bank across. Environment get share. Before industry hot themselves kind agree.\nFeel return memory certain drug."
+    },
+    "currency": [
+        "TZS",
+        "Tanzanian shilling"
+    ]
+}
