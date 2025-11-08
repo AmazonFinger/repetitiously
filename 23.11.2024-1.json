@@ -1,0 +1,25 @@
+{
+    "name": "Erica Gill",
+    "age": 70,
+    "address": {
+        "street": "Jared Lake",
+        "city": "Port Kaylastad",
+        "state": "Massachusetts",
+        "zip": "79199"
+    },
+    "contact": {
+        "phone": "(486)969-4650",
+        "servicePhone": "800516963"
+    },
+    "birthday": "1955-03-10",
+    "ip": "39.194.48.226",
+    "foo": "bar",
+    "profile": {
+        "about": "Speech economy recognize recent particular his. Wife nor recognize theory base.\nMay anything let despite itself perform. Occur respond cover able animal.",
+        "bio": "Finally scientist skin suddenly hot probably very page. Floor sure point. Nation bed reflect maybe produce."
+    },
+    "currency": [
+        "VND",
+        "Vietnamese đồng"
+    ]
+}
