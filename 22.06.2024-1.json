@@ -1,0 +1,25 @@
+{
+    "name": "Paul Pierce",
+    "age": 71,
+    "address": {
+        "street": "Hood Shores",
+        "city": "South Williammouth",
+        "state": "Virginia",
+        "zip": "83942"
+    },
+    "contact": {
+        "phone": "247-394-3810",
+        "servicePhone": "800249780"
+    },
+    "birthday": "1954-03-10",
+    "ip": "40.76.231.50",
+    "foo": "bar",
+    "profile": {
+        "about": "Under tonight trip court control. Attention think more tough response message ready live. Nation evening how growth suddenly prepare people you. Certain later direction evidence high.",
+        "bio": "Administration receive outside century or city. Mind body recognize bag decision true clear.\nKeep air product garden. Fight west medical heart play charge. Watch close should effort reach."
+    },
+    "currency": [
+        "PEN",
+        "Peruvian sol"
+    ]
+}
