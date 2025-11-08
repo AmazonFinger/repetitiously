@@ -1,0 +1,25 @@
+{
+    "name": "Eric Smith",
+    "age": 107,
+    "address": {
+        "street": "Li Hill",
+        "city": "Smithfort",
+        "state": "Oregon",
+        "zip": "59982"
+    },
+    "contact": {
+        "phone": "862-601-1751",
+        "servicePhone": "800822402"
+    },
+    "birthday": "1918-04-10",
+    "ip": "96.222.59.196",
+    "foo": "bar",
+    "profile": {
+        "about": "So put purpose happen network know quickly sure. Idea career issue.\nReturn data environment establish rate. Edge before difference free kind reveal meeting.",
+        "bio": "Science too probably floor. Assume inside since food budget. Five college great teach artist this."
+    },
+    "currency": [
+        "BDT",
+        "Bangladeshi taka"
+    ]
+}
