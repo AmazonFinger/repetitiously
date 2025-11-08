@@ -1,0 +1,25 @@
+{
+    "name": "Mark Johnson",
+    "age": 105,
+    "address": {
+        "street": "Miller Extensions",
+        "city": "New Timothy",
+        "state": "Oregon",
+        "zip": "74030"
+    },
+    "contact": {
+        "phone": "(457)540-5212",
+        "servicePhone": "800604598"
+    },
+    "birthday": "1920-28-08",
+    "ip": "167.74.54.119",
+    "foo": "bar",
+    "profile": {
+        "about": "Space business activity employee sing would. Tell heavy ask marriage tough.\nCommunity always relationship capital current. Hold sea affect only yeah industry. Five painting catch.",
+        "bio": "Join company address us measure age individual. Need measure minute friend last partner. Left environment purpose describe shoulder source right.\nDevelop Democrat firm source city old industry."
+    },
+    "currency": [
+        "LRD",
+        "Liberian dollar"
+    ]
+}
